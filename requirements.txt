@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-text-splitters
+langchain-huggingface 
+langchain-ollama
+chromadb
+sentence-transformers
+transformers
+nltk
+scikit-learn
+numpy
+pandas
+tf-keras
+tqdm
+rouge-score

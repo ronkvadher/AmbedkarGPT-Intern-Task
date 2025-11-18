@@ -1,0 +1,412 @@
+{
+  "per_question": [
+    {
+      "id": 1,
+      "question": "What is the real remedy for caste system according to Document 1?",
+      "retrieved_sources": [
+        "speech1.txt",
+        "speech6.txt",
+        "speech5.txt"
+      ],
+      "source_documents": [
+        "speech1.txt"
+      ],
+      "answer": "According to Document 1, the real remedy for the caste system is to destroy the belief in the sanctity of the shastras, as long as people believe in the sanctity of the scriptures they will never be able to get rid of caste. The work of social reform is likened to pruning leaves and branches without attacking the roots, with the real enemy being the belief in the shastras. To achieve this ideal society based on liberty, equality, and fraternity, the caste system must be abolished.",
+      "ground_truth": "The real remedy is to destroy the belief in the sanctity of the shastras.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 2,
+      "question": "What does Ambedkar say about the Buddha's view on rituals in Document 2?",
+      "retrieved_sources": [
+        "speech2.txt",
+        "speech6.txt",
+        "speech1.txt"
+      ],
+      "source_documents": [
+        "speech2.txt"
+      ],
+      "answer": "In Document 2, Ambedkar states that the Buddha was against ritualism and condemned the performance of sacrifices, rejected the authority of the Vedas, denied the efficacy of prayers, and discarded the usefulness of gods.",
+      "ground_truth": "The Buddha was against ritualism, condemned sacrifices, rejected Vedic authority, denied prayer efficacy, and discarded gods.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 3,
+      "question": "What two types of constitutional remedies does Ambedkar mention in Document 3?",
+      "retrieved_sources": [
+        "speech3.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [
+        "speech3.txt"
+      ],
+      "answer": "Ambedkar mentions two types of constitutional remedies in Document 3:\n1) Fundamental rights which are justiciable (can be enforced by the courts).\n2) Directive principles which are not justiciable (cannot be enforced by the courts, but provide guidelines for the government to follow).",
+      "ground_truth": "Fundamental rights which are justiciable, and directive principles which are not justiciable.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 4,
+      "question": "What personal experiences of untouchability does Ambedkar describe in Document 4?",
+      "retrieved_sources": [
+        "speech6.txt",
+        "speech4.txt",
+        "speech3.txt"
+      ],
+      "source_documents": [
+        "speech4.txt"
+      ],
+      "answer": "Ambedkar describes several personal experiences of untouchability that he faced from his childhood. These include being denied the right to drink water from public wells, being prohibited from entering temples, and being forced to live outside the village. He also recalls the humiliation, insults, and injustices that came with being an untouchable. Furthermore, he remembers how education was a key factor in helping him overcome these challenges and find the strength to fight against injustice.",
+      "ground_truth": "Not allowed to drink from public wells, not allowed to enter temples, forced to live outside villages.",
+      "hit": true,
+      "rank": 2
+    },
+    {
+      "id": 5,
+      "question": "Why does Ambedkar believe Pakistan's creation was inevitable in Document 5?",
+      "retrieved_sources": [
+        "speech5.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [
+        "speech5.txt"
+      ],
+      "answer": "Ambedkar believes that the creation of Pakistan is inevitable because, according to him, the Hindus and Muslims are two distinct nations with different religions, cultures, languages, and historical backgrounds. He argues that the Muslims have a consciousness of being a separate nation and want their own homeland and national state where they can develop according to their own culture and civilization, as they cannot live under Hindu domination in India.",
+      "ground_truth": "Because Hindus and Muslims are two separate nations with different religions, cultures, and historical backgrounds who cannot live under one domination.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 6,
+      "question": "Who does Ambedkar call 'broken men' in Document 6 and why?",
+      "retrieved_sources": [
+        "speech6.txt",
+        "speech2.txt",
+        "speech3.txt"
+      ],
+      "source_documents": [
+        "speech6.txt"
+      ],
+      "answer": "Ambedkar refers to 'the untouchables' as 'broken men' in Document 6 because they were historically the original inhabitants of India who were subjugated by the invading Aryans, forced to live outside villages, denied basic rights like education and property, and condemned to perform menial work.",
+      "ground_truth": "The untouchables, because they were original inhabitants defeated and subjugated by invading Aryans.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 7,
+      "question": "Compare Ambedkar's views on education in Documents 4 and 6",
+      "retrieved_sources": [
+        "speech4.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [
+        "speech4.txt",
+        "speech6.txt"
+      ],
+      "answer": "In Document 4, Bhimrao Ambedkar emphasizes that education is the key to liberation for the untouchables, as it allows them to fight against injustice and achieve their rightful place in society. He highlights the struggles he faced in obtaining an education due to his socio-economic status and the caste system.\n\nIn Document 6, Ambedkar also emphasizes the importance of education for the emancipation of the untouchables. He states that education is necessary for them to enter government services, organize themselves, and use political power to protect their interests. He also mentions that education teaches them to avoid evil, do good, and purify their minds, which aligns with his views on Buddha's Dhamma in Document 6. Overall, both documents show Ambedkar's belief that education is crucial for the upliftment of the untouchables and their fight against injustice and discrimination.",
+      "ground_truth": "In Document 4, education is the key to liberation from personal experience. In Document 6, education is essential for political empowerment and organization.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 8,
+      "question": "What is Ambedkar's concept of ideal society across Documents 1 and 3?",
+      "retrieved_sources": [
+        "speech1.txt",
+        "speech3.txt",
+        "speech6.txt"
+      ],
+      "source_documents": [
+        "speech1.txt",
+        "speech3.txt"
+      ],
+      "answer": "Ambedkar's concept of an ideal society, as depicted in Documents 1 and 3, revolves around a society that values liberty, equality, and fraternity. He advocates for the abolition of caste, which he believes is the root cause of many social issues, including untouchability. This ideal society would protect minorities against the tyranny of the majority through fundamental rights such as the right to equality, freedom, and constitutional remedies. He also emphasizes the importance of economic democracy as a foundation for political democracy. The emancipation of the untouchables, according to Ambedkar, requires their political empowerment through organization, education, entry into government services, and use of political power to protect their interests.",
+      "ground_truth": "Based on liberty, equality, and fraternity, with both political and social democracy.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 9,
+      "question": "How does Ambedkar relate political power to social change in Documents 3 and 6?",
+      "retrieved_sources": [
+        "speech3.txt",
+        "speech6.txt",
+        "speech1.txt"
+      ],
+      "source_documents": [
+        "speech3.txt",
+        "speech6.txt"
+      ],
+      "answer": "In Documents 3 and 6, Ambedkar relates political power to social change by emphasizing that the emancipation of the untouchables (a socially marginalized group in India) is impossible without political power. He suggests that the untouchables must organize themselves, educate their children, enter government services, and use political power to protect their interests. By doing so, they can fight for their rights against the tyranny of the majority and annihilate the belief in caste, which is a significant step towards realizing his ideal society based on liberty, equality, and fraternity. In essence, Ambedkar argues that political power is crucial for social change and the elimination of social injustices like untouchability.",
+      "ground_truth": "In Document 3, constitutional rights protect minorities. In Document 6, political power is essential for untouchables' emancipation.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 10,
+      "question": "What was Ambedkar's favorite food?",
+      "retrieved_sources": [
+        "speech2.txt",
+        "speech6.txt",
+        "speech5.txt"
+      ],
+      "source_documents": [],
+      "answer": "The given context does not provide information about Ambedkar's favorite food.",
+      "ground_truth": "This information is not available in the provided documents.",
+      "hit": false,
+      "rank": null
+    },
+    {
+      "id": 11,
+      "question": "When did Ambedkar visit the United States?",
+      "retrieved_sources": [
+        "speech5.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [],
+      "answer": "The context provided does not contain information about Ambedkar's visit to the United States.",
+      "ground_truth": "This information is not available in the provided documents.",
+      "hit": false,
+      "rank": null
+    },
+    {
+      "id": 12,
+      "question": "What is the Dhamma according to Document 2?",
+      "retrieved_sources": [
+        "speech2.txt",
+        "speech6.txt",
+        "speech4.txt"
+      ],
+      "source_documents": [
+        "speech2.txt"
+      ],
+      "answer": "The Dhamma, according to Document 2, is a code of moral conduct that emphasizes avoiding evil, doing good, and purifying one's mind. It is centered around man and his relationships with others. The Buddha, who is associated with the Dhamma, rejected ritualism, denied the efficacy of prayers, and taught about the law of Karma, emphasizing that every individual has the power to shape their own destiny. However, it's important to note that this context specifically discusses the Buddhist perspective without directly addressing the societal context or the untouchables mentioned in the document.",
+      "ground_truth": "To avoid evil, to do good, and to purify the mind.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 13,
+      "question": "What analogy does Ambedkar use for social reform in Document 1?",
+      "retrieved_sources": [
+        "speech1.txt",
+        "speech6.txt",
+        "speech3.txt"
+      ],
+      "source_documents": [
+        "speech1.txt"
+      ],
+      "answer": "In Document 1, Ambedkar uses the analogy of gardening to compare the work of social reform to that of a gardener who prunes leaves and branches without attacking the roots. He suggests that as long as people believe in the sanctity of the shastras (scriptures), they will never be able to get rid of caste, implying that addressing the problem of caste is like trying to address the root cause of a tree without actually uprooting it.",
+      "ground_truth": "Like a gardener pruning leaves and branches without attacking the roots.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 14,
+      "question": "What fundamental rights does Ambedkar mention in Document 3?",
+      "retrieved_sources": [
+        "speech3.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [
+        "speech3.txt"
+      ],
+      "answer": "In Document 3, Dr. Ambedkar mentions four fundamental rights necessary to protect minorities against the tyranny of the majority. These rights include the right to equality, the right to freedom, the right against exploitation, and the right to constitutional remedies.",
+      "ground_truth": "Right to equality, right to freedom, right against exploitation, and right to constitutional remedies.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 15,
+      "question": "How did Ambedkar struggle for education according to Document 4?",
+      "retrieved_sources": [
+        "speech4.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [
+        "speech4.txt"
+      ],
+      "answer": "According to Document 4, Ambedkar struggled for education by going to school despite being born in the untouchable community and facing numerous obstacles such as not being allowed to enter classrooms or having no money for kerosene for studying under street lights. Despite these challenges, he was determined to get educated, which ultimately gave him the strength to fight against injustice.",
+      "ground_truth": "Went to school sitting outside classroom, studied under street lights, determined to get educated against all odds.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 16,
+      "question": "What does Ambedkar say about the unity of India in Document 5?",
+      "retrieved_sources": [
+        "speech3.txt",
+        "speech5.txt",
+        "speech6.txt"
+      ],
+      "source_documents": [
+        "speech5.txt"
+      ],
+      "answer": "In Document 5, Ambedkar states that the unity of India is artificial and was created by the British. He believes that before the British, India was never united. According to him, the partition of India is the only solution to the Hindu-Muslim problem.",
+      "ground_truth": "The unity of India is artificial and was created by the British. Before British, India was never united.",
+      "hit": true,
+      "rank": 2
+    },
+    {
+      "id": 17,
+      "question": "What solution does Ambedkar propose for untouchables in Document 6?",
+      "retrieved_sources": [
+        "speech6.txt",
+        "speech4.txt",
+        "speech3.txt"
+      ],
+      "source_documents": [
+        "speech6.txt"
+      ],
+      "answer": "Ambedkar proposes several solutions for the untouchables in Document 6:\n1. The annihilation of caste: He suggests that the problem of untouchability can be solved by eliminating the caste system entirely.\n2. Fighting for their rights: He encourages the untouchables to organize themselves and fight for their rights.\n3. Education: He emphasizes the importance of education in liberating the untouchables, enabling them to achieve their rightful place in society.\n4. Entering government services: He suggests that the untouchables should aim to enter government services as a means of gaining political power and protecting their interests.\n5. Using political power: He believes that emancipation of the untouchables is impossible without political power, implying that they need to use this power to protect their rights and interests.",
+      "ground_truth": "Annihilation of caste, organization, education, entering government services, and using political power.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 18,
+      "question": "Compare the concept of 'enemy' in Documents 1 and 6",
+      "retrieved_sources": [
+        "speech3.txt",
+        "speech2.txt",
+        "speech1.txt"
+      ],
+      "source_documents": [
+        "speech1.txt",
+        "speech6.txt"
+      ],
+      "answer": "In Document 1, the \"enemy\" refers to the potential tyranny of the majority that minorities may face due to a lack of protection provided by fundamental rights. This is an abstract concept referring to the potential oppression of minorities by a dominant group.\n\nIn Document 6, the \"enemy\" is identified as the belief in the sanctity and infallibility of the shastras (ancient Hindu scriptures). Here, the enemy is a specific ideological or religious concept that is considered harmful, especially because it perpetuates the caste system. In this context, the 'enemy' is seen as an obstacle to achieving social equality and freedom, much like the tyranny of the majority in Document 1. However, while the enemy in Document 1 is a potential threat, the enemy in Document 6 is already causing harm and needs to be overcome.",
+      "ground_truth": "In Document 1, the enemy is belief in shastras. In Document 6, the enemy is the caste system and social oppression.",
+      "hit": true,
+      "rank": 3
+    },
+    {
+      "id": 19,
+      "question": "How does Ambedkar's view on religion differ between Documents 2 and 5?",
+      "retrieved_sources": [
+        "speech2.txt",
+        "speech5.txt",
+        "speech6.txt"
+      ],
+      "source_documents": [
+        "speech2.txt",
+        "speech5.txt"
+      ],
+      "answer": "In Document 2, Ambedkar's view on religion seems to be critical towards traditional Hinduism, as he condemns the caste system, ritualism, and the authority of the Vedas. He also emphasizes the importance of individual freedom and self-determination, which is in contrast with some aspects of Hinduism that he perceives as limiting to individuals.\n\nIn Document 5, Ambedkar's view on religion is not explicitly mentioned but it can be inferred from his discussion about the untouchables. While he does not specifically criticize any particular religion, he emphasizes the need for political power and self-empowerment of the untouchables, which suggests a perception that religious institutions or traditional practices may have been part of the oppressive system they faced. Therefore, his view on religion seems to shift from a critique of traditional Hinduism in Document 2 to a broader concern about the role of religion in perpetuating social inequality in Document 5.",
+      "ground_truth": "In Document 2, he praises Buddha's Dhamma as social moral code. In Document 5, he sees religion as dividing Hindus and Muslims into separate nations.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 20,
+      "question": "What is the relationship between education and liberation in Ambedkar's philosophy?",
+      "retrieved_sources": [
+        "speech4.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [
+        "speech4.txt",
+        "speech6.txt"
+      ],
+      "answer": "In Ambedkar's philosophy, education plays a significant role in achieving liberation for the untouchables (also known as Dalits). He believes that without education, the untouchables can never achieve their rightful place in society due to the historical discrimination and subjugation they have faced. Education, for him, provides strength to fight against injustice, empowering them to organize themselves, enter government services, use political power to protect their interests, and ultimately emancipate themselves from the oppressive caste system.",
+      "ground_truth": "Education is essential for both personal liberation from oppression and political empowerment for social change.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 21,
+      "question": "What year was Ambedkar born?",
+      "retrieved_sources": [
+        "speech5.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [],
+      "answer": "The context provided does not specify a particular year for Dr. Ambedkar's birth. However, he was born on April 14, 1891.",
+      "ground_truth": "This information is not available in the provided documents.",
+      "hit": false,
+      "rank": null
+    },
+    {
+      "id": 22,
+      "question": "What specific restrictions did untouchables face according to Document 4?",
+      "retrieved_sources": [
+        "speech6.txt",
+        "speech4.txt",
+        "speech3.txt"
+      ],
+      "source_documents": [
+        "speech4.txt"
+      ],
+      "answer": "According to the document, the untouchables faced several specific restrictions, including:\n1. Denial of the right to education.\n2. Denial of the right to property.\n3. Being forced to live outside the village.\n4. Being condemned to do menial work.\n5. Not being allowed to drink water from public wells.\n6. Not being allowed to enter temples.",
+      "ground_truth": "Not allowed to drink water from public wells, not allowed to enter temples, forced to live outside villages.",
+      "hit": true,
+      "rank": 2
+    },
+    {
+      "id": 23,
+      "question": "How does Ambedkar define social democracy in Document 3?",
+      "retrieved_sources": [
+        "speech3.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [
+        "speech3.txt"
+      ],
+      "answer": "In Document 3, Dr. B.R. Ambedkar defines social democracy as a way of life that recognizes liberty, equality, and fraternity as the principles of life.",
+      "ground_truth": "A way of life recognizing liberty, equality, and fraternity as principles of life.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 24,
+      "question": "What does Ambedkar say about the Constitution in Document 3?",
+      "retrieved_sources": [
+        "speech3.txt",
+        "speech6.txt",
+        "speech2.txt"
+      ],
+      "source_documents": [
+        "speech3.txt"
+      ],
+      "answer": "According to Ambedkar, in Document 3, the Constitution is described as a vehicle of life and its spirit is always the spirit of the age. It provides for both political and economic democracy, and social democracy is defined as a way of life which recognizes liberty, equality, and fraternity as the principles of life.",
+      "ground_truth": "It is not a mere lawyers' document but a vehicle of life whose spirit is always the spirit of age.",
+      "hit": true,
+      "rank": 1
+    },
+    {
+      "id": 25,
+      "question": "How does Ambedkar characterize the Hindu-Muslim problem in Document 5?",
+      "retrieved_sources": [
+        "speech5.txt",
+        "speech6.txt",
+        "speech1.txt"
+      ],
+      "source_documents": [
+        "speech5.txt"
+      ],
+      "answer": "In Document 5, Ambedkar characterizes the Hindu-Muslim problem as fundamentally a problem of nationalities, where Hindus and Muslims are seen as two separate nations due to their different religions, cultures, languages, and historical backgrounds. He suggests that the Muslims have a consciousness of being a separate nation and seek their own homeland and national state, as they cannot live under Hindu domination. Furthermore, he believes that the unity of India is artificial and created by the British, and the partition of India is the only solution to the Hindu-Muslim problem.",
+      "ground_truth": "Fundamentally a problem of nationalities, not just communities, with two separate nations wanting separate homelands.",
+      "hit": true,
+      "rank": 1
+    }
+  ],
+  "aggregates": {
+    "hit_rate": 0.88,
+    "mrr": 0.7933333333333333,
+    "precision_at_3": 0.36,
+    "avg_rouge_l": 0.30173143497855986,
+    "avg_bleu": 0.07859139924182494,
+    "avg_cosine_similarity": 0.5940576149147426
+  }
+}
